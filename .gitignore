@@ -1,0 +1,6 @@
+﻿# Ignore personal certificates / IDs
+preuves/*.pdf
+preuves/*certificate*
+preuves/*Certificat*
+preuves/*passport*
+preuves/*id*
